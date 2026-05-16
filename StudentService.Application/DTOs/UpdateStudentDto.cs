@@ -9,7 +9,7 @@ namespace StudentService.Application.DTOs
 {
     public class UpdateStudentDto
     {
-        
+         
         public string? Name { get; set; }
 
         [Range(18, 60)]
